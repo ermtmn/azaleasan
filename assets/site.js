@@ -1,5 +1,9 @@
 // Azaleasan — language switch (EN / TR) and small UI helpers
 (function () {
+  // Clickjacking protection: refuse to be shown inside another site's frame
+  if (window.top !== window.self) {
+    try { window.top.location = window.self.location.href; } catch (e) { document.documentElement.style.display = "none"; }
+  }
   var KEY = "azaleasan-lang";
   var root = document.documentElement;
 
