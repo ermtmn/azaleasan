@@ -3,10 +3,10 @@
   --ink:#0f1b2d;
   --ink-soft:#3a4558;
   --muted:#6b7385;
-  --red:#e0343a;
-  --red-deep:#c22a30;
-  --blossom:#f28a8f;
-  --blush:#fdeceb;
+  --red:#0a8aab;
+  --red-deep:#0b6f8a;
+  --blossom:#7fd3e6;
+  --blush:#e4f6fb;
   --paper:#fefefe;
   --paper-2:#faf7f5;
   --line:#ebe5e2;
@@ -60,7 +60,7 @@ html[data-lang="tr"] [lang="en"]{display:none !important}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:56px 0 72px;text-align:center}
-.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(242,138,143,.14),rgba(242,138,143,0) 65%);top:-160px;right:-180px;pointer-events:none}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(61,188,219,.16),rgba(61,188,219,0) 65%);top:-160px;right:-180px;pointer-events:none}
 .hero-logo{width:min(640px,92%);margin:0 auto 14px;mix-blend-mode:multiply}
 .tagline{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 auto 30px;font:600 clamp(.8rem,1.9vw,1.05rem) var(--head);letter-spacing:.42em;text-transform:uppercase;color:var(--ink);padding-left:.42em}
 .tagline::before,.tagline::after{content:"";flex:0 1 70px;height:1.5px;background:var(--ink)}
@@ -110,7 +110,7 @@ section{padding:80px 0}
 
 /* contact */
 .contact-box{background:var(--ink);color:#fff;border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;position:relative;overflow:hidden}
-.contact-box::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--red),rgba(224,52,58,0) 70%);right:-80px;top:-120px;opacity:.55}
+.contact-box::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--red),rgba(10,138,171,0) 70%);right:-80px;top:-120px;opacity:.55}
 .contact-box h2{color:#fff;margin-bottom:.3em}
 .contact-box p{color:#c9cfdb;margin:0}
 .contact-box .btn{border-color:#fff;color:#fff;position:relative;z-index:1}
@@ -129,7 +129,7 @@ section{padding:80px 0}
 span.store{opacity:.55}
 a.store.live{opacity:1;text-decoration:none;box-shadow:0 4px 14px rgba(15,27,45,.25);transition:transform .15s}
 a.store.live:hover{transform:translateY(-2px)}
-a.store.live:focus-visible{outline:3px solid #e0343a;outline-offset:3px}
+a.store.live:focus-visible{outline:3px solid #2fb3d4;outline-offset:3px}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .feature{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
 .feature h3{font-size:1.08rem;margin-bottom:.35em}
