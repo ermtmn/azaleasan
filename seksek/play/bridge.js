@@ -1,3 +1,6 @@
+// Başka bir sitenin çerçevesi (iframe) içinde açılmayı reddet (clickjacking koruması)
+if (window.top !== window.self) { try { window.top.location = window.self.location.href; } catch (e) { document.documentElement.style.display = 'none'; } }
+
 // Seksek ↔ Firebase köprüsü.
 // Oyun kodu `claude.use("room" | "db" | "user")` arayüzünü kullanır (Claude'daki web sürümüyle aynı kod).
 // Bu dosya aynı arayüzü Firebase ile sağlar:
